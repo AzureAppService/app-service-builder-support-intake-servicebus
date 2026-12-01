@@ -1,0 +1,18 @@
+components:
+  - name: site
+    role: static
+    rootDirectory: client
+    path: /
+    output: public
+  - name: api
+    role: web
+    rootDirectory: server
+    platform: nodejs
+    platformVersion: "24"
+    path: /api
+    build: npm ci --omit=dev && npm run build
+    run:
+      start: node index.js
+      port: 8080
+      healthCheckPath: /api/health
+      healthCheckStatusCodes: [200]

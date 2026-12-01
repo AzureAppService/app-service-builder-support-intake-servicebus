@@ -1,0 +1,41 @@
+:root {
+  font: 16px/1.5 system-ui, sans-serif;
+  color: #17243d;
+  background: #eff4f9;
+  --accent: #165fce;
+  --muted: #465a76;
+  --border: #cdd9e7;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.masthead { display: flex; justify-content: space-between; align-items: center; gap: .75rem; background: #11233f; padding: 1.15rem max(5vw, calc((100vw - 1060px) / 2)); color: #fff; }
+.brand { color: inherit; text-decoration: none; font-size: 1.2rem; white-space: nowrap; }
+.brand span { font-weight: 750; }
+.preview { font-size: .7rem; font-weight: 750; letter-spacing: .12em; color: #c1d9fa; }
+main { max-width: 1096px; margin: auto; padding: 2.4rem 1.15rem 1.7rem; }
+.intro { margin-bottom: 1.65rem; }
+h1, h2 { margin: 0; letter-spacing: -.025em; }
+h1 { font-size: clamp(2.15rem, 6vw, 3.35rem); }
+h2 { font-size: 1.4rem; }
+p { color: var(--muted); margin: .45rem 0 .85rem; }
+.eyebrow { color: #1457b9; font-size: .72rem; font-weight: 800; letter-spacing: .16em; margin: 0; }
+.workspace { display: grid; grid-template-columns: 1.15fr 1fr; gap: 1.2rem; align-items: start; }
+.card { background: white; border: 1px solid var(--border); border-radius: 16px; padding: 1.45rem; box-shadow: 0 7px 25px #1839650d; }
+.triage { background: #f7fbff; }
+label { display: block; font-size: .91rem; font-weight: 650; }
+input, select, textarea { display: block; width: 100%; margin: .3rem 0 .85rem; padding: .7rem .75rem; font: inherit; color: inherit; background: #fbfdff; border: 1px solid #aebed2; border-radius: 7px; }
+textarea { resize: vertical; }
+button { font: inherit; font-size: .91rem; font-weight: 700; color: white; background: var(--accent); border: 1px solid transparent; border-radius: 7px; padding: .65rem .95rem; cursor: pointer; }
+.secondary { color: #104f9b; background: #edf5ff; border-color: #acc9ec; }
+button:disabled { opacity: .58; cursor: not-allowed; }
+:focus-visible { outline: 3px solid #407be1; outline-offset: 3px; }
+.actions { display: flex; flex-wrap: wrap; gap: .55rem; }
+.result { margin-bottom: 0; overflow-wrap: anywhere; }
+.result:empty, ol:empty { display: none; }
+ol { padding-left: 1.4rem; }
+li { margin-top: .8rem; overflow-wrap: anywhere; }
+li p { margin: .15rem 0; white-space: pre-wrap; }
+small { color: var(--muted); }
+footer { color: var(--muted); text-align: center; font-size: .84rem; padding: 0 1rem 2rem; }
+footer span { margin: 0 .2rem; }
+@media (max-width: 720px) { .workspace { grid-template-columns: 1fr; } }
