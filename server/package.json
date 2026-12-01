@@ -1,0 +1,17 @@
+{
+  "name": "northstar-support-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "24.x" },
+  "scripts": {
+    "start": "node index.js",
+    "build": "node stage.js",
+    "test": "node --test",
+    "lint": "node --check index.js && node --check intake.js && node --check queue.js && node --check stage.js"
+  },
+  "dependencies": {
+    "@azure/identity": "4.14.1",
+    "@azure/service-bus": "7.10.0"
+  }
+}

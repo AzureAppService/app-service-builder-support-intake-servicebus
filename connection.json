@@ -1,0 +1,10 @@
+{
+  "name": "support-queue",
+  "type": "serviceBus",
+  "resourceId": "/subscriptions/<subscription-id>/resourceGroups/<group>/providers/Microsoft.ServiceBus/namespaces/<namespace>",
+  "managedIdentity": { "type": "SystemAssigned" },
+  "settings": [
+    { "field": "namespace", "value": "<namespace>.servicebus.windows.net", "environmentVariable": "SERVICE_BUS_NAMESPACE" },
+    { "field": "entityName", "value": "support-intake", "environmentVariable": "SERVICE_BUS_ENTITY_NAME" }
+  ]
+}

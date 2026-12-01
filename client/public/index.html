@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Northstar Support | Request intake</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="/">✦ <span>Northstar</span> Support</a>
+    <span class="preview">DEV / TEST SAMPLE</span>
+  </header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">CUSTOMER SUPPORT</p>
+      <h1>How can we help?</h1>
+      <p>Send a fictional support request. Azure Service Bus keeps it in a queue until a staff member is ready to review it.</p>
+    </section>
+    <div class="workspace">
+      <section class="card" aria-labelledby="request-title">
+        <h2 id="request-title">New support request</h2>
+        <p id="connection" role="status">Checking queue configuration…</p>
+        <form id="request">
+          <label for="category">Category</label>
+          <select id="category" name="category" required>
+            <option value="">Select a category</option>
+            <option>Account access</option>
+            <option>Billing</option>
+            <option>Technical issue</option>
+            <option>Other</option>
+          </select>
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" minlength="5" maxlength="100" required placeholder="Example: Export button is unavailable">
+          <label for="details">Description</label>
+          <textarea id="details" name="details" minlength="10" maxlength="1000" required rows="4" placeholder="Describe the issue using fictional details only."></textarea>
+          <button type="submit" disabled>Submit request</button>
+        </form>
+        <p id="receipt" class="result" role="status"></p>
+      </section>
+      <section class="card triage" aria-labelledby="triage-title">
+        <p class="eyebrow">STAFF ONLY</p>
+        <h2 id="triage-title">Queue triage</h2>
+        <p>Peek at up to 10 queued requests without removing them. Complete the next available ticket only after reviewing the queue.</p>
+        <div class="actions">
+          <button id="peek" type="button" class="secondary" disabled>Peek at queue</button>
+          <button id="complete" type="button" disabled>Complete next</button>
+        </div>
+        <p id="triage-result" class="result" role="status"></p>
+        <ol id="messages"></ol>
+      </section>
+    </div>
+  </main>
+  <footer>Azure App Service Builder <span>·</span> Service Bus <span>·</span> Managed identity</footer>
+</body>
+</html>
